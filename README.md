@@ -53,26 +53,26 @@ Dashboard
 ## Screenshots
 
 ### Dashboard
-![Dashboard top](Projects/ServiceNow/AegisAI/Screenshots/01a-dashboard-top.png)
-![Dashboard bottom](Projects/ServiceNow/AegisAI/Screenshots/01b-dashboard-bottom.png)
+![Dashboard top](01a-dashboard-top.png)
+![Dashboard bottom](01b-dashboard-bottom.png)
 
 ### Data model
-![Data model](Projects/ServiceNow/AegisAI/Screenshots/02-data-model.png)
+![Data model](02-data-model.png)
 
 ### Business rules
-![Business rules](Projects/ServiceNow/AegisAI/Screenshots/03-business-rules.png)
+![Business rules](03-business-rules.png)
 
 ### Flows
-![Flows](Projects/ServiceNow/AegisAI/Screenshots/04-flows.png)
+![Flows](04-flows.png)
 
 ### Flow execution
-![Flow execution](Projects/ServiceNow/AegisAI/Screenshots/05-flow-execution.png)
+![Flow execution](05-flow-execution.png)
 
 ### Analysis record
-![Analysis record](Projects/ServiceNow/AegisAI/Screenshots/06-analysis-record.png)
+![Analysis record](06-analysis-record.png)
 
 ### Recommended actions
-![Recommended actions](Projects/ServiceNow/AegisAI/Screenshots/07-recommended-actions.png)
+![Recommended actions](07-recommended-actions.png)
 
 ## Tech used
 
