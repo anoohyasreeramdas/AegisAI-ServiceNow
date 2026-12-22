@@ -14,12 +14,12 @@ AegisAI watches each IT service, scores its health, and detects patterns early. 
 
 ## Features
 
-- **Health score calculation** for each IT service (Healthy, Warning, Critical)
+- **Health classification thresholds:** Healthy (80–100), Warning (50–79), Critical (below 50)
 - **Service health history** recorded on every change
 - **5 pattern detections:** Incident Spike, Recurring Issue, High Resolution Time, Unusual Activity, Health Degradation
 - **3 automated flows** that create Insights, Recommended Actions and Advanced Analysis
 - **Auto-filled timestamps** on new Insights
-- **Dashboard** with health cards and live lists
+- **Interactive dashboard** displaying Healthy, Warning, Critical and Total Services, AegisAI Insights and Recommended Actions
 
 ## How it works
 
@@ -77,7 +77,8 @@ Dashboard
 ## Tech used
 
 - ServiceNow scoped application
-- Business Rules and Script Include (server-side JavaScript)
+- Business Rules (health scoring and pattern detection)
+- Script Include (`AegisAIPatternUtils`) for reusable server-side pattern detection logic
 - Flow Designer
 - UI Builder (dashboard)
 
